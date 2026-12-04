@@ -6,8 +6,8 @@ from shapely.geometry import shape, Point, LineString
 from shapely.ops import unary_union
 from shapely.prepared import prep
 
-NET_FILE = "network/main_act.net.xml"
-LEVELS_FILE = "inputs/evac_levels_A-E_100m.geojson"
+NET_FILE = "main_act.net.xml"
+LEVELS_FILE = "evac_levels_A-E_100m.geojson"
 EVAC = {"A", "B", "C"}          # levels that evacuate in this run (change per run)
 
 net = sumolib.net.readNet(NET_FILE, withPrograms=True)
