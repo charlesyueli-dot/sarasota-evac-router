@@ -1,0 +1,4 @@
+mcp==2.3.0
+sumolib==1.28.0
+traci==1.28.0
+shapely==2.2.0
